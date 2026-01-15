@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_case_study_sections",
+  "info": {
+    "displayName": "sections"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "list": {
+      "type": "json"
+    },
+    "banners": {
+      "type": "component",
+      "component": "case-study.banners",
+      "repeatable": true
+    },
+    "itemsText": {
+      "type": "component",
+      "component": "case-study.items-text",
+      "repeatable": true
+    },
+    "type": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

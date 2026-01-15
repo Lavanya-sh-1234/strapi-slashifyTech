@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_case_study_list_cards",
+  "info": {
+    "displayName": "listCards"
+  },
+  "options": {},
+  "attributes": {
+    "subtitle": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "listTitle": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_blog_related_posts",
+  "info": {
+    "displayName": "relatedPosts"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_blog_lists",
+  "info": {
+    "displayName": "list"
+  },
+  "options": {},
+  "attributes": {
+    "items": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

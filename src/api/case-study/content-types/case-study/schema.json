@@ -1,0 +1,47 @@
+{
+  "kind": "collectionType",
+  "collectionName": "case_studies",
+  "info": {
+    "singularName": "case-study",
+    "pluralName": "case-studies",
+    "displayName": "Case-Study"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "badge": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "uid",
+      "required": true
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false,
+      "required": true
+    },
+    "clientOverview": {
+      "type": "component",
+      "component": "case-study.client-overview",
+      "repeatable": false
+    },
+    "sections": {
+      "type": "component",
+      "component": "case-study.sections",
+      "repeatable": true
+    },
+    "listCards": {
+      "type": "component",
+      "component": "case-study.list-cards",
+      "repeatable": false
+    }
+  }
+}

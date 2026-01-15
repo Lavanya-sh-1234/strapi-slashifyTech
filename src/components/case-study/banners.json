@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_case_study_banners",
+  "info": {
+    "displayName": "banners",
+    "icon": "picture"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "imageAlt": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

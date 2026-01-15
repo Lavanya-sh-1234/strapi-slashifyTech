@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_case_study_items_texts",
+  "info": {
+    "displayName": "itemsText"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
